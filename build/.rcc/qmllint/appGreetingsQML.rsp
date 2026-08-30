@@ -1,0 +1,14 @@
+--bare
+-I
+/home/kazxe/projects/c_cpp/greetingsQML/build
+-I
+/home/kazxe/projects/c_cpp/greetingsQML/build/GreetingsModule
+-I
+/home/kazxe/projects/c_cpp/greetingsQML/build
+-I
+/usr/lib/qt6/qml
+--resource
+/home/kazxe/projects/c_cpp/greetingsQML/build/.qt/rcc/qmake_GreetingsModule.qrc
+--resource
+/home/kazxe/projects/c_cpp/greetingsQML/build/.qt/rcc/appGreetingsQML_raw_qml_0.qrc
+/home/kazxe/projects/c_cpp/greetingsQML/main.qml

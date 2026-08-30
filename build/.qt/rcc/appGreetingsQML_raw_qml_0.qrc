@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/GreetingsModule/">
+    <file alias="main.qml">/home/kazxe/projects/c_cpp/greetingsQML/main.qml</file>
+  </qresource>
+</RCC>
+

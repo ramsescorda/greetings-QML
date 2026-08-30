@@ -1,0 +1,3 @@
+[<SLASH>home<SLASH>kazxe<SLASH>projects<SLASH>c_cpp<SLASH>greetingsQML]
+importPaths="/home/kazxe/projects/c_cpp/greetingsQML/build:/home/kazxe/projects/c_cpp/greetingsQML/build/GreetingsModule:/usr/lib/qt6/qml"
+resourceFiles="/home/kazxe/projects/c_cpp/greetingsQML/build/.qt/rcc/qmake_GreetingsModule.qrc:/home/kazxe/projects/c_cpp/greetingsQML/build/.qt/rcc/appGreetingsQML_raw_qml_0.qrc"
