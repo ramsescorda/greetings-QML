@@ -24,3 +24,17 @@ Make sure you have Qt 6, CMake, Ninja, and a C++ compiler installed on your syst
 ```bash
 # Arch Linux
 sudo pacman -S qt6-base qt6-declarative cmake ninja clang
+
+Build Steps
+Clone the repository:
+
+git clone [https://github.com/USERNAME/greetingsQML.git](https://github.com/USERNAME/greetingsQML.git)
+cd greetingsQML
+Configure & Build:
+
+cmake -B build -S . -G Ninja -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+cmake --build build
+Run the Application:
+
+./build/appGreetingsQML
+
