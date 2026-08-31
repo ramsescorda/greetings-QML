@@ -1,1 +1,4 @@
 build/
+greetingsQML.code-workspace
+.cache/
+output/
