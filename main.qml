@@ -6,7 +6,7 @@ ApplicationWindow {
     width: 400
     height: 300
     visible: true
-    title: "Latihan QML Dasar"
+    title: "BASIC QML"
     color: "#1e1e2e"
 
     ColumnLayout {
@@ -14,7 +14,7 @@ ApplicationWindow {
         spacing: 15
 
         Text {
-            text: "Belajar Event Input GUI"
+            text: "QML EVENT INPUT"
             color: "#ffffff"
             font.pixelSize: 18
             font.bold: true
