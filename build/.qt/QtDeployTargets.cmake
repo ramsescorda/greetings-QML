@@ -1,2 +1,0 @@
-set(__QT_DEPLOY_TARGET_appGreetingsQML_FILE /home/kazxe/projects/c_cpp/greetingsQML/build/appGreetingsQML)
-set(__QT_DEPLOY_TARGET_appGreetingsQML_TYPE EXECUTABLE)

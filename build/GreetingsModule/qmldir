@@ -1,5 +1,0 @@
-module GreetingsModule
-typeinfo appGreetingsQML.qmltypes
-prefer :/GreetingsModule/
-depends QtQuick
-
